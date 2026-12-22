@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">بنك الأسئلة</string>
+    <string name="tab_library">المكتبة</string>
+    <string name="tab_questions">الأسئلة</string>
+    <string name="tab_ask">اسأل ملفاتك</string>
+    <string name="tab_quiz">الاختبار</string>
+    <string name="hero_title">كل أسئلة منهجك\nدون أي اختصار</string>
+    <string name="hero_subtitle">ارفع أي عدد من الملفات مهما كان حجمها، وسنستخرج كل سؤال مصنفاً ومقسماً بالكامل.</string>
+    <string name="action_new_project">مادة جديدة</string>
+    <string name="action_upload_files">رفع ملفات دراسية</string>
+    <string name="action_paste_text">لصق نص</string>
+    <string name="action_start_extraction">استخراج كل الأسئلة</string>
+    <string name="action_resume_extraction">استكمال الاستخراج</string>
+    <string name="action_pause_extraction">إيقاف مؤقت</string>
+    <string name="action_export_all">تصدير البنك كاملاً</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="cd_hero_banner">رسم توضيحي لمكتبة ملفات دراسية منظمة</string>
+    <string name="cd_empty_library">رسم توضيحي لدفتر دراسة مفتوح مع بطاقات أسئلة مصنفة</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_bookmark">حفظ في المفضلة</string>
+    <string name="cd_share">مشاركة</string>
+    <string name="cd_send">إرسال</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_clear_search">مسح البحث</string>
+</resources>

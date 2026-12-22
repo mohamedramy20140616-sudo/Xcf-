@@ -1,0 +1,6 @@
+{
+  "name": "بنك الأسئلة",
+  "description": "استخرج جميع الأسئلة من ملفاتك الدراسية مهما كان حجمها مصنفة ومقسمة بالكامل دون اختصار.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
