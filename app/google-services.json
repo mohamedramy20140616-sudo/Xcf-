@@ -1,0 +1,92 @@
+{
+  "project_info": {
+    "project_number": "849925497683",
+    "project_id": "gen-lang-client-0497412220",
+    "storage_bucket": "gen-lang-client-0497412220.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849925497683:android:74af155c2241a0caf577a6",
+        "android_client_info": {
+          "package_name": "com.aistudio.omnilife.qxtrkp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "849925497683-i8ei9igvrjp9aes1cmj5g9ifg5ibupjp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.omnilife.qxtrkp",
+            "certificate_hash": "c31758263482cbf9d0cf27556d61fbcaa4621b4f"
+          }
+        },
+        {
+          "client_id": "849925497683-l62q74vsnhsv8l6ojim01vmi54jjgig1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.omnilife.qxtrkp",
+            "certificate_hash": "9ae0a97435aa3ba8d6f1195e9d469dae6bc6c6d2"
+          }
+        },
+        {
+          "client_id": "849925497683-jmjp4tdnjenj1a2524bcavhri2mffcfb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuvOY3cMq5Q3At7J6iJcZCC5C2lhU4L-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "849925497683-jmjp4tdnjenj1a2524bcavhri2mffcfb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849925497683:android:b132b20d78bc07d3f577a6",
+        "android_client_info": {
+          "package_name": "com.aistudio.studyqbank.krmxpt"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "849925497683-dp3q194vm09k7i8g4nll2n6a74q7uldg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.studyqbank.krmxpt",
+            "certificate_hash": "8b942e184b6c35e0e89b572a1f22a6d06689c593"
+          }
+        },
+        {
+          "client_id": "849925497683-jmjp4tdnjenj1a2524bcavhri2mffcfb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuvOY3cMq5Q3At7J6iJcZCC5C2lhU4L-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "849925497683-jmjp4tdnjenj1a2524bcavhri2mffcfb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
